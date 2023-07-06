@@ -7,3 +7,4 @@
 - Becoming an effective project manager
 - The project management life cycle and methodologies
 - Organizational structure and culture
+- Weekly Challenge 1
