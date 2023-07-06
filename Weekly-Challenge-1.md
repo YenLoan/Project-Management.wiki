@@ -41,7 +41,7 @@ _department. Which of the following best describes your colleague's role at your
 * helps ensure that a project delivers goods or services that meet the customer's needs
 
 7. _Fill in the blank: Typically, projects have a(n) _______________ beginning and end._
-* **defined **
+* **defined**
 * broad
 * immovable
 * vague
