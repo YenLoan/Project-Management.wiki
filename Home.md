@@ -7,4 +7,4 @@
 - Becoming an effective project manager
 - The project management life cycle and methodologies
 - Organizational structure and culture
-- Weekly Challenge 1
+- [Weekly Challenge 1](https://github.com/YenLoan/Project-Management/wiki/Weekly-Challenge-1)
