@@ -9,5 +9,21 @@
 - [Weekly Challenge 4](https://github.com/YenLoan/Project-Management/wiki/1.4.3.-Weekly-Challenge-4)
 
 ## 2. [Project Initiation: Starting a Successful Project](https://github.com/YenLoan/Project-Management/wiki/2.-Project-Initiation:-Starting-a-Successful-Project)
-## 3. 
-## 4. 
+- [Fundamentals of project initiation]()
+- [Defining project goals, scope, and success criteria]()
+- [Working effectively with stakeholders]()
+- [Utilizing resources and tools for project success]()
+- [Weekly Challenge 1]()
+- [Weekly Challenge 2]()
+- [Weekly Challenge 3]()
+- [Weekly Challenge 4]()
+## 3. []()
+- [Weekly Challenge 1]()
+- [Weekly Challenge 2]()
+- [Weekly Challenge 3]()
+- [Weekly Challenge 4]()
+## 4. []()
+- [Weekly Challenge 1]()
+- [Weekly Challenge 2]()
+- [Weekly Challenge 3]()
+- [Weekly Challenge 4]()
