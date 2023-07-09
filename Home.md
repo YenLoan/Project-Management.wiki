@@ -14,7 +14,7 @@
 - [Working effectively with stakeholders]()
 - [Utilizing resources and tools for project success]()
 - [Weekly Challenge 1](https://github.com/YenLoan/Project-Management/wiki/2.1.2.-Weekly-Challenge-1)
-- [Weekly Challenge 2]()
+- [Weekly Challenge 2](https://github.com/YenLoan/Project-Management/wiki/2.2.9.-Weekly-Challenge-2)
 - [Weekly Challenge 3]()
 - [Weekly Challenge 4]()
 ## 3. []()
