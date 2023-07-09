@@ -8,6 +8,6 @@
 - [Weekly Challenge 3](https://github.com/YenLoan/Project-Management/wiki/1.3.4.-Weekly-Challenge-3)
 - [Weekly Challenge 4](https://github.com/YenLoan/Project-Management/wiki/1.4.3.-Weekly-Challenge-4)
 
-## 2. [Project Initiation: Starting a Successful Project]()
+## 2. [Project Initiation: Starting a Successful Project](https://github.com/YenLoan/Project-Management/wiki/2.-Project-Initiation:-Starting-a-Successful-Project)
 ## 3. 
 ## 4. 
