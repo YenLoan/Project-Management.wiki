@@ -15,21 +15,23 @@
 - This article, titled [Roll Call: We Asked the Project Management Community: What Steps Do You Take To Identify and Prioritize All Stakeholders at the Start of a Project?](https://www.pmi.org/learning/library/identify-prioritize-stakeholders-11408) , describes additional strategies for identifying stakeholders to further increase your understanding.
 - [Completing a stakeholder analysis](https://coursera.org/share/d8c2f9fef03384bb6b2ce58242ef2e85)
 - **RACI Chart**
-- [Utilizing resources and tools for project success]()
 
 ![image](https://github.com/YenLoan/Project-Management/assets/86727193/88142553-e6da-4397-8279-fdc5d67a32f1)
 
 
 - [Weekly Challenge 1](https://github.com/YenLoan/Project-Management/wiki/2.1.2.-Weekly-Challenge-1)
 - [Weekly Challenge 2](https://github.com/YenLoan/Project-Management/wiki/2.2.9.-Weekly-Challenge-2)
-- [Weekly Challenge 4]()
+
 ## 3. []()
-- [Weekly Challenge 1]()
-- [Weekly Challenge 2]()
-- [Weekly Challenge 3]()
-- [Weekly Challenge 4]()
+- Breaking down the **work breakdown structure** (WBS)
+- [Creating a project plan: Tools and templates](https://github.com/YenLoan/Project-Management/wiki/Creating-a-project-plan:-Tools-and-templates)
+
+![image](https://github.com/YenLoan/Project-Management/assets/86727193/d3a43fc3-7532-44f0-8bf1-d5dbe92bb049)
+
+-How project plan components are connected
+
+![image](https://github.com/YenLoan/Project-Management/assets/86727193/150fed91-2a26-4f26-8c08-871358b3113e)
+
+
 ## 4. []()
-- [Weekly Challenge 1]()
-- [Weekly Challenge 2]()
-- [Weekly Challenge 3]()
-- [Weekly Challenge 4]()
+- 
