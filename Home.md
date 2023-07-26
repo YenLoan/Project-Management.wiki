@@ -11,7 +11,10 @@
 ## 2. [Project Initiation: Starting a Successful Project](https://github.com/YenLoan/Project-Management/wiki/2.-Project-Initiation:-Starting-a-Successful-Project)
 - [Fundamentals of project initiation: Performing a cost-benefit analysis](https://github.com/YenLoan/Project-Management/wiki/2.1.-Performing-a-cost%E2%80%90benefit-analysis)
 - [Defining project goals, scope, and success criteria](https://github.com/YenLoan/Project-Management/wiki/2.2.-Defining-project-goals,-scope,-and-success-criteria)
-- [Working effectively with stakeholders]()
+- [Working effectively with stakeholders](https://coursera.org/share/227fdf83a824b29d6ae7d7fd800a916e)
+- This article, titled 
+[Roll Call: We Asked the Project Management Community: What Steps Do You Take To Identify and Prioritize All Stakeholders at the Start of a Project?](https://www.pmi.org/learning/library/identify-prioritize-stakeholders-11408)
+, describes additional strategies for identifying stakeholders to further increase your understanding.
 - [Utilizing resources and tools for project success]()
 - [Weekly Challenge 1](https://github.com/YenLoan/Project-Management/wiki/2.1.2.-Weekly-Challenge-1)
 - [Weekly Challenge 2](https://github.com/YenLoan/Project-Management/wiki/2.2.9.-Weekly-Challenge-2)
