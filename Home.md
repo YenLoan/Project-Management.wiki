@@ -12,13 +12,16 @@
 - [Fundamentals of project initiation: Performing a cost-benefit analysis](https://github.com/YenLoan/Project-Management/wiki/2.1.-Performing-a-cost%E2%80%90benefit-analysis)
 - [Defining project goals, scope, and success criteria](https://github.com/YenLoan/Project-Management/wiki/2.2.-Defining-project-goals,-scope,-and-success-criteria)
 - [Working effectively with stakeholders](https://coursera.org/share/227fdf83a824b29d6ae7d7fd800a916e)
-- This article, titled 
-[Roll Call: We Asked the Project Management Community: What Steps Do You Take To Identify and Prioritize All Stakeholders at the Start of a Project?](https://www.pmi.org/learning/library/identify-prioritize-stakeholders-11408)
-, describes additional strategies for identifying stakeholders to further increase your understanding.
+- This article, titled [Roll Call: We Asked the Project Management Community: What Steps Do You Take To Identify and Prioritize All Stakeholders at the Start of a Project?](https://www.pmi.org/learning/library/identify-prioritize-stakeholders-11408) , describes additional strategies for identifying stakeholders to further increase your understanding.
+- [Completing a stakeholder analysis](https://coursera.org/share/d8c2f9fef03384bb6b2ce58242ef2e85)
+- **RACI Chart**
 - [Utilizing resources and tools for project success]()
+
+![image](https://github.com/YenLoan/Project-Management/assets/86727193/88142553-e6da-4397-8279-fdc5d67a32f1)
+
+
 - [Weekly Challenge 1](https://github.com/YenLoan/Project-Management/wiki/2.1.2.-Weekly-Challenge-1)
 - [Weekly Challenge 2](https://github.com/YenLoan/Project-Management/wiki/2.2.9.-Weekly-Challenge-2)
-- [Weekly Challenge 3]()
 - [Weekly Challenge 4]()
 ## 3. []()
 - [Weekly Challenge 1]()
