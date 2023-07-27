@@ -24,7 +24,7 @@
 
 ## 3. []()
 - Breaking down the **work breakdown structure** (WBS)
-- [Creating a project plan: Tools and templates](https://github.com/YenLoan/Project-Management/wiki/Creating-a-project-plan:-Tools-and-templates)
+- [Creating a project plan: Tools and templates](https://github.com/YenLoan/Project-Management/wiki/2.3.-Creating-a-project-plan:-Tools-and-templates)
 
 ![image](https://github.com/YenLoan/Project-Management/assets/86727193/d3a43fc3-7532-44f0-8bf1-d5dbe92bb049)
 
