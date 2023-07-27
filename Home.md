@@ -54,3 +54,17 @@
 - [Escalation issues](https://github.com/YenLoan/Project-Management/wiki/2.4.2.-Escalating-issues)
 - [Quality management concepts](https://github.com/YenLoan/Project-Management/wiki/2.4.3.-Quality-management-concepts)
 - [User acceptance testing: Goals, best practices, and management](https://github.com/YenLoan/Project-Management/wiki/2.4.4.-User-acceptance-testing:-Goals,-best-practices,-and-management)
+- [Retrospective Template.docx](https://github.com/YenLoan/Project-Management/files/12182419/Retrospective.Template.docx)
+- [Data ethics considerations](https://github.com/YenLoan/Project-Management/wiki/4.1.-Data-ethics-considerations)
+- [Ethical Decision Making](https://www.scu.edu/ethics/ethics-resources/ethical-decision-making/)
+- [Creating an effective influencing statement](https://github.com/YenLoan/Project-Management/wiki/4.2.-Creating-an-effective-influencing-statement)
+
+![image](https://github.com/YenLoan/Project-Management/assets/86727193/0ac1ac16-404a-4364-9dbd-795a89af54e3)
+
+- [Demonstrating project impact to stakeholders](https://github.com/YenLoan/Project-Management/wiki/4.3.-Demonstrating-project-impact-to-stakeholders)
+
+## 5. Agile Project Management
+- [The fundamentals of Agile]()
+- [Scrum 101]()
+- [Implementing Scrum]()
+- [Applying Agile in the organization]()
