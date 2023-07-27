@@ -32,6 +32,8 @@
 
 ![image](https://github.com/YenLoan/Project-Management/assets/86727193/150fed91-2a26-4f26-8c08-871358b3113e)
 
+- Procurement:
+![image](https://github.com/YenLoan/Project-Management/assets/86727193/49760238-09eb-4b1d-8309-1a116206da17)
 
 ## 4. []()
 - 
