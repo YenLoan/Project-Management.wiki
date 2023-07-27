@@ -39,8 +39,14 @@
 - [Risk Management](https://github.com/YenLoan/Project-Management/wiki/2.3.1.-Risk-Management)
 - [Communication is key](https://github.com/YenLoan/Project-Management/wiki/2.3.2.-Communication-is-key)
 
-- Tailoring a resume for project management: [Tailoring a resume for project management.pdf](https://github.com/YenLoan/Project-Management/files/12182019/Tailoring.a.resume.for.project.management.pdf)
+- [Tailoring a resume for project management.pdf](https://github.com/YenLoan/Project-Management/files/12182019/Tailoring.a.resume.for.project.management.pdf)
 
-- 
-## 4. []()
-- 
+- [Activity Exemplar_ Project management resume.docx](https://github.com/YenLoan/Project-Management/files/12182064/Activity.Exemplar_.Project.management.resume.docx)
+
+- [OKRs for personal and professional development](https://github.com/YenLoan/Project-Management/wiki/2.3.3.-OKRs-for-personal-and-professional-development)
+
+## 4. Project Execution: Running the Project
+- [Tracking methods](https://github.com/YenLoan/Project-Management/wiki/2.4.1.-Tracking-Methods)
+- A project status report
+![image](https://github.com/YenLoan/Project-Management/assets/86727193/adb7685a-9ed2-4f12-8849-89e1b155ec90)
+
