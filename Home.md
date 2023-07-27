@@ -66,5 +66,5 @@
 ## 5. Agile Project Management
 - [The fundamentals of Agile]()
 - [Scrum 101]()
-- [Implementing Scrum]()
+- [Implementing Scrum](https://github.com/YenLoan/Project-Management/wiki/5.3.-Implementing-Scrum)
 - [Applying Agile in the organization]()
