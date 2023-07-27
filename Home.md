@@ -68,3 +68,5 @@
 - [Scrum 101](https://github.com/YenLoan/Project-Management/wiki/5.2.-Scrum-101)
 - [Implementing Scrum](https://github.com/YenLoan/Project-Management/wiki/5.3.-Implementing-Scrum)
 - [Applying Agile in the organization](https://github.com/YenLoan/Project-Management/wiki/5.4.-Applying-Agile-in-the-organization)
+
+## 6. Capstone: Applying Project Management in the Real World
