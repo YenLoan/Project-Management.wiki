@@ -18,11 +18,12 @@
 
 ![image](https://github.com/YenLoan/Project-Management/assets/86727193/88142553-e6da-4397-8279-fdc5d67a32f1)
 
+- **Gantt Charts** : [Link](https://www.atlassian.com/agile/project-management/gantt-chart)
 
 - [Weekly Challenge 1](https://github.com/YenLoan/Project-Management/wiki/2.1.2.-Weekly-Challenge-1)
 - [Weekly Challenge 2](https://github.com/YenLoan/Project-Management/wiki/2.2.9.-Weekly-Challenge-2)
 
-## 3. []()
+## 3. Project Planning: Putting It All Together
 - Breaking down the **work breakdown structure** (WBS)
 - [Creating a project plan: Tools and templates](https://github.com/YenLoan/Project-Management/wiki/2.3.-Creating-a-project-plan:-Tools-and-templates)
 
@@ -35,5 +36,11 @@
 - Procurement:
 ![image](https://github.com/YenLoan/Project-Management/assets/86727193/49760238-09eb-4b1d-8309-1a116206da17)
 
+- [Risk Management](https://github.com/YenLoan/Project-Management/wiki/2.3.1.-Risk-Management)
+- [Communication is key](https://github.com/YenLoan/Project-Management/wiki/2.3.2.-Communication-is-key)
+
+- Tailoring a resume for project management: [Tailoring a resume for project management.pdf](https://github.com/YenLoan/Project-Management/files/12182019/Tailoring.a.resume.for.project.management.pdf)
+
+- 
 ## 4. []()
 - 
