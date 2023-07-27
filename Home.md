@@ -50,3 +50,7 @@
 - A project status report
 ![image](https://github.com/YenLoan/Project-Management/assets/86727193/adb7685a-9ed2-4f12-8849-89e1b155ec90)
 
+- [Contingency Planning](https://www.projectmanager.com/blog/contingency-plan)
+- [Escalation issues](https://github.com/YenLoan/Project-Management/wiki/2.4.2.-Escalating-issues)
+- [Quality management concepts](https://github.com/YenLoan/Project-Management/wiki/2.4.3.-Quality-management-concepts)
+- [User acceptance testing: Goals, best practices, and management](https://github.com/YenLoan/Project-Management/wiki/2.4.4.-User-acceptance-testing:-Goals,-best-practices,-and-management)
